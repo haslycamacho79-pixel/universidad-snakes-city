@@ -1,0 +1,226 @@
+{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Georgia, serif;
+    background: #f5f2eb;
+    color: #202c25;
+}
+
+header {
+    background: #14251e;
+    color: #fff;
+    text-align: center;
+    padding: 35px 15px;
+}
+
+.logo {
+    font-size: 35px;
+    color: #d5bd83;
+    letter-spacing: 8px;
+    margin-bottom: 12px;
+}
+
+header h1 {
+    font-size: 23px;
+    letter-spacing: 3px;
+}
+
+header p {
+    color: #d5bd83;
+    font-size: 11px;
+    margin-top: 12px;
+    letter-spacing: 3px;
+}
+
+nav {
+    background: #20372c;
+    padding: 18px 8px;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 22px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 13px;
+}
+
+nav a:hover {
+    color: #d5bd83;
+}
+
+.hero {
+    min-height: 430px;
+    padding: 100px 20px;
+    text-align: center;
+    background: #e9e4d8;
+}
+
+.subtitulo {
+    color: #927b4d;
+    letter-spacing: 3px;
+    font-size: 11px;
+    margin-bottom: 25px;
+}
+
+.hero h2 {
+    font-size: 42px;
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    margin-bottom: 30px;
+    color: #666;
+}
+
+.boton {
+    display: inline-block;
+    background: #20372c;
+    color: white;
+    padding: 16px 24px;
+    text-decoration: none;
+    font-size: 12px;
+    letter-spacing: 1px;
+}
+
+.seccion {
+    text-align: center;
+    padding: 70px 20px;
+}
+
+.seccion h2 {
+    font-size: 25px;
+    margin-bottom: 15px;
+}
+
+.seccion > p {
+    color: #777;
+}
+
+.tarjetas {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    margin-top: 35px;
+}
+
+.tarjetas article {
+    background: white;
+    border: 1px solid #d8c9a6;
+    padding: 35px 20px;
+    width: 280px;
+}
+
+.tarjetas h3 {
+    margin-bottom: 15px;
+    color: #927b4d;
+}
+
+.tarjetas p {
+    color: #666;
+    line-height: 1.6;
+}
+
+footer {
+    background: #14251e;
+    color: #d5bd83;
+    text-align: center;
+    padding: 25px;
+    font-size: 11px;
+    letter-spacing: 2px;}
+
+.formulario {
+    max-width: 600px;
+    margin: 40px auto;
+    padding: 35px;
+    background: white;
+    border: 1px solid #d5bd83;
+    text-align: left;
+}
+
+.formulario label {
+    display: block;
+    margin: 18px 0 8px;
+    color: #20372c;
+    font-weight: bold;
+}
+
+.formulario input,
+.formulario select,
+.formulario textarea {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #d8c9a6;
+    background: #f5f2eb;
+    font-family: Georgia, serif;
+    font-size: 14px;
+}
+
+.formulario textarea {
+    min-height: 120px;
+    resize: vertical;
+}
+
+.formulario button {
+    width: 100%;
+    margin-top: 25px;
+    padding: 16px;
+    background: #20372c;
+    color: white;
+    border: none;
+    font-family: Georgia, serif;
+    letter-spacing: 2px;
+    cursor: pointer;
+}
+
+.formulario button:hover {
+    background: #927b4d;
+}
+.login {
+  max-width: 420px;
+  margin: 80px auto;
+  padding: 40px;
+  background: #17202b;
+  border: 1px solid #b49a69;
+  border-radius: 12px;
+  text-align: center;
+  color: #f5f0e6;
+}
+
+.login h1 {
+  color: #d9c18b;
+  font-size: 25px;
+}
+
+.login p {
+  color: #c6bba5;
+}
+
+.login input,
+.login select {
+  width: 100%;
+  padding: 13px;
+  margin: 10px 0;
+  box-sizing: border-box;
+}
+
+.login button {
+  width: 100%;
+  padding: 14px;
+  background: #b49a69;
+  border: none;
+  cursor: pointer;
+  font-weight: bold;
+}

@@ -1,0 +1,248 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Universidad de Snake City</title>
+
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#10151d;color:#eee9df;font-family:Georgia,serif}
+header{background:#17202b;padding:22px;text-align:center;border-bottom:1px solid #b49a69}
+header h1{color:#d9c18b;letter-spacing:3px;margin:0}
+header p{font-size:10px;letter-spacing:4px;color:#c6bba5}
+nav{display:flex;justify-content:center;flex-wrap:wrap;gap:18px;padding:17px;background:#131c27}
+nav a{color:#eee9df;text-decoration:none;font-size:13px}
+nav a:hover{color:#d9c18b}
+section{padding:55px 8%;scroll-margin-top:20px}
+.hero{text-align:center;padding:100px 20px;background:linear-gradient(120deg,#17202b,#263445,#111820)}
+.hero h2{font-size:36px;color:#d9c18b}
+.hero p{color:#d2c8b7}
+h2,h3{color:#d9c18b}
+.subtitle{color:#c6bba5;letter-spacing:3px;font-size:11px}
+button,.button{display:inline-block;background:#b49a69;color:#10151d;padding:13px 22px;border:0;text-decoration:none;cursor:pointer;font-weight:bold;margin:6px}
+button:hover,.button:hover{background:#d9c18b}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px}
+.card{background:#1b2532;border:1px solid #8c754b;padding:25px;border-radius:5px}
+.card p{color:#c6c6c6;line-height:1.6}
+input,select,textarea{width:100%;padding:13px;margin:8px 0;background:#f5f0e6;border:0;color:#222;font-family:Arial}
+textarea{min-height:90px}
+form{max-width:550px;margin:20px auto}
+.panel{display:none}
+.login{max-width:430px;margin:40px auto;background:#1b2532;padding:30px;border:1px solid #b49a69;text-align:center}
+.notice{text-align:center;color:#d9c18b;margin-top:15px}
+footer{text-align:center;padding:30px;background:#17202b;color:#c6bba5;font-size:12px}
+hr{border:0;border-top:1px solid #8c754b}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>UNIVERSIDAD DE SNAKE CITY</h1>
+<p>EXCELENCIA · PRESTIGIO · FUTURO</p>
+</header>
+
+<nav>
+<a href="#inicio">Inicio</a>
+<a href="#universidad">Universidad</a>
+<a href="#carreras">Carreras</a>
+<a href="#becas">Becas</a>
+<a href="#inscripciones">Inscripciones</a>
+<a href="#acceso">Acceso institucional</a>
+</nav>
+
+<main id="principal">
+
+<section class="hero" id="inicio">
+<p class="subtitle">BIENVENIDO A NUESTRA INSTITUCIÓN</p>
+<h2>El futuro comienza aquí</h2>
+<p>Formamos profesionales con excelencia, liderazgo y compromiso.</p>
+<a class="button" href="#carreras">Conoce nuestras carreras</a>
+<a class="button" href="#inscripciones">Inscríbete</a>
+</section>
+
+<section id="universidad">
+<h2>Nuestra universidad</h2>
+<p>La Universidad de Snake City es una institución dedicada a la formación académica, el desarrollo profesional y la excelencia educativa.</p>
+<div class="grid">
+<div class="card">
+<h3>Excelencia</h3>
+<p>Educación de calidad y alto nivel académico.</p>
+</div>
+<div class="card">
+<h3>Prestigio</h3>
+<p>Una comunidad universitaria comprometida.</p>
+</div>
+<div class="card">
+<h3>Futuro</h3>
+<p>Preparación para nuevos retos profesionales.</p>
+</div>
+</div>
+</section>
+
+<hr>
+
+<section id="carreras">
+<h2>Oferta académica</h2>
+<p>Conoce nuestros programas universitarios.</p>
+<div class="grid">
+<div class="card">
+<h3>Facultad de Medicina</h3>
+<p>Formación en ciencias médicas, atención y cuidado de la salud.</p>
+<button onclick="alert('Próximamente: información de Medicina')">Conocer carrera</button>
+</div>
+<div class="card">
+<h3>Facultad de Derecho</h3>
+<p>Formación jurídica, legislación y administración de justicia.</p>
+<button onclick="alert('Próximamente: información de Derecho')">Conocer carrera</button>
+</div>
+</div>
+</section>
+
+<hr>
+
+<section id="becas">
+<h2>Programa de becas</h2>
+<p>Contamos con programas de apoyo para estudiantes que cumplan los requisitos institucionales.</p>
+<div class="grid">
+<div class="card">
+<h3>Beca académica</h3>
+<p>Apoyo basado en el desempeño académico.</p>
+</div>
+<div class="card">
+<h3>Beca institucional</h3>
+<p>Apoyo sujeto a convocatoria y disponibilidad.</p>
+</div>
+</div>
+
+<h3>Solicitar una beca</h3>
+<form id="becaForm">
+<input placeholder="Nombre del estudiante" required>
+<input placeholder="Matrícula" required>
+<select required>
+<option value="">Tipo de beca</option>
+<option>Académica</option>
+<option>Institucional</option>
+</select>
+<textarea placeholder="Motivo de la solicitud" required></textarea>
+<button type="submit">Enviar solicitud</button>
+<p class="notice" id="becaMensaje"></p>
+</form>
+</section>
+
+<hr>
+
+<section id="inscripciones">
+<h2>Inscripciones</h2>
+<p>Inicia tu proceso de admisión a la Universidad de Snake City.</p>
+<form id="inscripcionForm">
+<input placeholder="Nombre completo" required>
+<input type="email" placeholder="Correo electrónico" required>
+<select required>
+<option value="">Carrera de interés</option>
+<option>Medicina</option>
+<option>Derecho</option>
+</select>
+<button type="submit">Enviar inscripción</button>
+<p class="notice" id="inscripcionMensaje"></p>
+</form>
+</section>
+
+<hr>
+
+<section id="acceso">
+<h2 style="text-align:center">Plataforma institucional</h2>
+<p style="text-align:center">Acceso exclusivo para miembros de la universidad.</p>
+
+<div class="login">
+<h2>Iniciar sesión</h2>
+<form id="loginForm">
+<input id="usuario" placeholder="Usuario institucional" required>
+<input id="password" type="password" placeholder="Contraseña" required>
+<select id="tipo" required>
+<option value="">Tipo de cuenta</option>
+<option value="alumno">Alumno</option>
+<option value="profesor">Profesor</option>
+<option value="admin">Administración</option>
+</select>
+<button type="submit">INICIAR SESIÓN</button>
+<p class="notice" id="mensaje"></p>
+</form>
+</div>
+</section>
+
+</main>
+
+<section class="panel" id="panel">
+<h2 id="tituloPanel">Panel institucional</h2>
+<p id="bienvenida"></p>
+<div class="grid" id="opciones"></div>
+<button onclick="cerrarSesion()">Cerrar sesión</button>
+</section>
+
+<footer>
+UNIVERSIDAD DE SNAKE CITY © 2026
+<br><br>
+Excelencia · Prestigio · Futuro
+</footer>
+
+<script>
+const cuentas={
+alumno:{usuario:"alumno",password:"1234",nombre:"Alumno de prueba",opciones:["Mis calificaciones","Mi horario","Mi expediente","Mis becas","Mis materias"]},
+profesor:{usuario:"profesor",password:"1234",nombre:"Profesor de prueba",opciones:["Mis grupos","Lista de alumnos","Registrar calificaciones","Mi horario"]},
+admin:{usuario:"admin",password:"1234",nombre:"Administración",opciones:["Inscripciones","Gestión de alumnos","Becas","Carreras","Profesores","Expedientes"]}
+};
+
+document.getElementById("loginForm").addEventListener("submit",function(e){
+e.preventDefault();
+const tipo=document.getElementById("tipo").value;
+const usuario=document.getElementById("usuario").value.trim();
+const password=document.getElementById("password").value;
+const cuenta=cuentas[tipo];
+
+if(cuenta&&usuario===cuenta.usuario&&password===cuenta.password){
+document.getElementById("principal").style.display="none";
+document.getElementById("panel").style.display="block";
+document.getElementById("tituloPanel").textContent="Panel de "+tipo;
+document.getElementById("bienvenida").textContent="Bienvenido, "+cuenta.nombre;
+const opciones=document.getElementById("opciones");
+opciones.innerHTML="";
+cuenta.opciones.forEach(function(opcion){
+const tarjeta=document.createElement("div");
+tarjeta.className="card";
+const titulo=document.createElement("h3");
+titulo.textContent=opcion;
+tarjeta.appendChild(titulo);
+opciones.appendChild(tarjeta);
+});
+window.scrollTo(0,0);
+}else{
+document.getElementById("mensaje").textContent="Usuario o contraseña incorrectos.";
+}
+});
+
+function cerrarSesion(){
+document.getElementById("panel").style.display="none";
+document.getElementById("principal").style.display="block";
+document.getElementById("loginForm").reset();
+document.getElementById("mensaje").textContent="";
+window.scrollTo(0,0);
+}
+
+document.getElementById("becaForm").addEventListener("submit",function(e){
+e.preventDefault();
+document.getElementById("becaMensaje").textContent="Solicitud de demostración registrada en esta sesión.";
+this.reset();
+});
+
+document.getElementById("inscripcionForm").addEventListener("submit",function(e){
+e.preventDefault();
+document.getElementById("inscripcionMensaje").textContent="Registro de demostración recibido en esta sesión.";
+this.reset();
+});
+</script>
+
+</body>
+</html>
