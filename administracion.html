@@ -52,6 +52,37 @@ footer { background:#17251f; color:white; text-align:center; padding:20px; margi
 <h2>Gestión de becas</h2>
 <p>Registro de solicitudes recibidas.</p>
 <div id="lista-solicitudes"></div>
+<style>
+#lista-solicitudes {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    margin-top: 25px;
+}
+
+#lista-solicitudes article {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    border: 1px solid #d8cbb8;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+    line-height: 1.8;
+}
+
+#lista-solicitudes h3 {
+    color: #263b30;
+    margin-bottom: 12px;
+}
+
+#lista-solicitudes button {
+    padding: 10px 14px;
+    margin: 5px 5px 0 0;
+    border: none;
+    border-radius: 5px;
+    background: #263b30;
+    color: white;
+}
+</style>
 </section>
 
 <section id="alumnos" class="seccion">
