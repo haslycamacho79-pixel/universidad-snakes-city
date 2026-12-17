@@ -57,6 +57,41 @@ footer { background:#17251f; color:white; text-align:center; padding:20px; margi
 <h2>Gestión de becas</h2>
 <p>Registro de solicitudes recibidas.</p>
 <div id="lista-solicitudes"></div>
+.tarjetas {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+    margin-top: 30px;
+}
+
+.tarjetas article {
+    background: #ffffff;
+    padding: 28px 20px;
+    border-radius: 14px;
+    border: 1px solid #ded5c7;
+    text-align: center;
+    min-height: 110px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+}
+
+.tarjetas h3 {
+    font-size: 15px;
+    margin-bottom: 15px;
+    color: #263b30;
+}
+
+.tarjetas .numero {
+    font-size: 32px;
+    font-weight: bold;
+    color: #94764b;
+    margin: 0;
+}
+
+@media (max-width: 400px) {
+    .tarjetas {
+        grid-template-columns: 1fr;
+    }
+}
 <style>
 #lista-solicitudes {
     display: grid;
