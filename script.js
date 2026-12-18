@@ -1,21 +1,26 @@
 
-/*
- Universidad de Snake City
- Esta versión no utiliza datos reales.
- La conexión segura con Supabase todavía está pendiente.
-*/
+const CORREO_ADMIN = "universidadsnakecity@gmail.com";
+const PASSWORD_ADMIN = "Snake123";
 
-const formulario = document.getElementById("login-form");
+document.addEventListener("DOMContentLoaded", () => {
+  const formulario = document.getElementById("loginForm");
 
-if (formulario) {
-    formulario.addEventListener("submit", function(event) {
-        event.preventDefault();
+  if (!formulario) return;
 
-        const mensaje = document.getElementById("mensaje");
+  formulario.addEventListener("submit", (evento) => {
+    evento.preventDefault();
 
-        if (mensaje) {
-            mensaje.textContent =
-                "El inicio de sesión todavía no está activado. Se necesita configurar Supabase Auth y los permisos.";
-        }
-    });
-}
+    const correo = document.getElementById("correo").value.trim();
+    const password = document.getElementById("password").value;
+
+    if (
+      correo === CORREO_ADMIN &&
+      password === PASSWORD_ADMIN
+    ) {
+      alert("¡Bienvenida a la administración de USC!");
+      window.location.href = "administracion.html";
+    } else {
+      alert("Correo o contraseña incorrectos.");
+    }
+  });
+});
