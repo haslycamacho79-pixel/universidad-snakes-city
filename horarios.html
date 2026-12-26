@@ -4,41 +4,43 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Horarios | USC</title>
+  <title>Horarios USC</title>
   <link rel="stylesheet" href="style.css">
+  <style>
+    .horario-imagen {
+      display: block;
+      width: 100%;
+      max-width: 850px;
+      height: auto;
+      margin: 25px auto;
+      border-radius: 12px;
+    }
+  </style>
 </head>
 <body>
 
 <header class="hero">
   <div class="logo">USC</div>
-  <p class="subtitulo">UNIVERSIDAD PRIVADA</p>
   <h1>HORARIOS ACADÉMICOS</h1>
   <p>Universidad de Snake City</p>
 </header>
 
 <main class="container">
-
   <section class="card">
-    <h2>Medicina</h2>
-    <p>Horario exclusivo de la carrera de Medicina.</p>
-    <h3>6:30 a. m. – 8:30 a. m.</h3>
-    <p>Lunes a viernes</p>
+    <h2>Horario oficial</h2>
+    <p>Consulta el horario correspondiente a tu carrera.</p>
+
+    <img
+      src="horario-usc.png"
+      alt="Horario académico de Medicina y Derecho"
+      class="horario-imagen"
+    >
   </section>
 
-  <section class="card">
-    <h2>Derecho</h2>
-    <p>Horario exclusivo de la carrera de Derecho.</p>
-    <h3>8:30 a. m. – 10:30 a. m.</h3>
-    <p>Lunes a viernes</p>
-  </section>
-
-  <a href="alumnos.html" class="button">Volver al portal de alumnos</a>
-
+  <a href="alumnos.html" class="button">Volver al portal</a>
 </main>
 
-<footer>
-  UNIVERSIDAD DE SNAKE CITY · USC
-</footer>
+<footer>UNIVERSIDAD DE SNAKE CITY · USC</footer>
 
 </body>
 </html>
