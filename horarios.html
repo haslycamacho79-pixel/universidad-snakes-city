@@ -1,46 +1,123 @@
-
 <!DOCTYPE html>
 <html lang="es">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Horarios USC</title>
-  <link rel="stylesheet" href="style.css">
-  <style>
-    .horario-imagen {
-      display: block;
-      width: 100%;
-      max-width: 850px;
-      height: auto;
-      margin: 25px auto;
-      border-radius: 12px;
-    }
-  </style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Horarios | Universidad de Snake City</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            padding: 25px 15px;
+            background: #071b16;
+            color: #f5f0df;
+            font-family: Georgia, serif;
+            text-align: center;
+        }
+
+        header {
+            padding: 25px 10px;
+            border-bottom: 1px solid #b99b55;
+        }
+
+        .logo {
+            color: #c9ad6c;
+            font-size: 13px;
+            letter-spacing: 5px;
+        }
+
+        h1 {
+            font-size: 27px;
+            letter-spacing: 2px;
+            margin-bottom: 10px;
+        }
+
+        .subtitulo {
+            color: #c9ad6c;
+            font-size: 12px;
+            letter-spacing: 3px;
+        }
+
+        main {
+            max-width: 850px;
+            margin: 35px auto;
+        }
+
+        .panel {
+            background: #102a22;
+            border: 1px solid #a88c50;
+            border-radius: 12px;
+            padding: 20px;
+        }
+
+        h2 {
+            color: #d2b675;
+            font-size: 21px;
+        }
+
+        .horario-imagen {
+            display: block;
+            width: 100%;
+            height: auto;
+            margin: 20px auto;
+            border-radius: 8px;
+        }
+
+        .volver {
+            display: inline-block;
+            margin-top: 25px;
+            padding: 13px 25px;
+            color: #071b16;
+            background: #c9ad6c;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+        }
+
+        footer {
+            margin-top: 40px;
+            color: #b9ad91;
+            font-size: 11px;
+            letter-spacing: 2px;
+        }
+    </style>
 </head>
+
 <body>
 
-<header class="hero">
-  <div class="logo">USC</div>
-  <h1>HORARIOS ACADÉMICOS</h1>
-  <p>Universidad de Snake City</p>
-</header>
+    <header>
+        <div class="logo">USC</div>
+        <h1>UNIVERSIDAD DE SNAKE CITY</h1>
+        <div class="subtitulo">PORTAL ACADÉMICO</div>
+    </header>
 
-<main class="container">
-  <section class="card">
-    <h2>Horario oficial</h2>
-    <p>Consulta el horario correspondiente a tu carrera.</p>
+    <main>
+        <div class="panel">
+            <h2>HORARIOS ACADÉMICOS</h2>
 
-    <img
-      src="horario-usc.png"
-      alt="Horario académico de Medicina y Derecho"
-      class="horario-imagen"
-    >
-  </section>
+            <p>
+                Consulta el horario correspondiente a tu carrera.
+            </p>
 
-  <a href="alumnos.html" class="button">Volver al portal</a>
-</main>
+            <img
+                src="horario-usc.png_20261226_000140_0000.png"
+                alt="Horario académico de Medicina y Derecho"
+                class="horario-imagen"
+            >
 
-<footer>UNIVERSIDAD DE SNAKE CITY · USC</footer>
+            <a href="alumnos.html" class="volver">
+                VOLVER AL PORTAL
+            </a>
+        </div>
+    </main>
+
+    <footer>
+        UNIVERSIDAD DE SNAKE CITY · EXCELENCIA ACADÉMICA
+    </footer>
 
 </body>
 </html>
