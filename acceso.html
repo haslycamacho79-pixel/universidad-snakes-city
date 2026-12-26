@@ -4,40 +4,58 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Acceso institucional | USC</title>
+  <title>Acceso Institucional | USC</title>
   <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
-  <main class="container">
-    <section class="card">
-      <h1>UNIVERSIDAD DE SNAKE CITY</h1>
-      <p>Portal de acceso institucional</p>
 
-      <form id="loginForm">
-        <label for="correo">Correo institucional</label>
-        <input
-          type="email"
-          id="correo"
-          placeholder="Ingresa tu correo"
-          required
-        >
+<header class="hero">
+  <div class="logo">USC</div>
+  <p class="subtitulo">UNIVERSIDAD PRIVADA</p>
+  <h1>UNIVERSIDAD DE SNAKE CITY</h1>
+  <p>Portal de acceso institucional</p>
+</header>
 
-        <label for="password">Contraseña</label>
-        <input
-          type="password"
-          id="password"
-          placeholder="Ingresa tu contraseña"
-          required
-        >
+<main class="acceso-contenedor">
 
-        <button type="submit">Ingresar</button>
-      </form>
+  <section class="panel">
+    <p class="etiqueta">ACCESO EXCLUSIVO</p>
+    <h2>Bienvenido</h2>
+    <p>Ingresa tus datos institucionales para continuar.</p>
 
-      <p>Universidad de Snake City · USC</p>
-    </section>
-  </main>
+    <form id="loginForm">
 
-  <script src="script.js"></script>
+      <label for="correo">Correo institucional</label>
+      <input
+        type="email"
+        id="correo"
+        placeholder="Ingresa tu correo"
+        required
+      >
+
+      <label for="password">Contraseña</label>
+      <input
+        type="password"
+        id="password"
+        placeholder="Ingresa tu contraseña"
+        required
+      >
+
+      <button type="submit" class="boton completo">
+        INGRESAR
+      </button>
+
+    </form>
+  </section>
+
+</main>
+
+<footer>
+  UNIVERSIDAD DE SNAKE CITY · USC
+</footer>
+
+<script src="script.js"></script>
+
 </body>
 </html>
